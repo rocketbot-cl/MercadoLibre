@@ -37,6 +37,7 @@ module = GetParams("module")
 
 global mercado_libre
 
+
 if module == "setCredentials":
     client_secret = GetParams("client_secret")
     client_id = GetParams("client_id")
@@ -44,6 +45,7 @@ if module == "setCredentials":
     redirect_uri = GetParams("redirect_uri")
     code = GetParams("code")
     access_token = GetParams("access_token")
+    timeout = GetParams("timeout")
     credentials_filename = 'credentials.json'
     file_credentials = base_path + "modules" + os.sep + "MercadoLibre" + os.sep + credentials_filename
     try:

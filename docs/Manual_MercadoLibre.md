@@ -1,14 +1,19 @@
+
+
+
+
 # MercadoLibre
   
-Module to work with MercadoLibre functions in Rocketbot  
+Module for interacting with MercadoLibre from Rocketbot.  
 
-*Read this in other languages: [English](Manual_MercadoLibre.md), [Español](Manual_MercadoLibre.es.md).*
+*Read this in other languages: [English](Manual_MercadoLibre.md), [Português](Manual_MercadoLibre.pr.md), [Español](Manual_MercadoLibre.es.md)*
   
-![banner](imgs/Banner_Mercadolibre.png)
+![banner](imgs/Banner_MercadoLibre.png)
 ## How to install this module
   
-__Download__ and __install__ the content in 'modules' folder in Rocketbot path  
-
+To install the module in Rocketbot Studio, it can be done in two ways:
+1. Manual: __Download__ the .zip file and unzip it in the modules folder. The folder name must be the same as the module and inside it must have the following files and folders: \__init__.py, package.json, docs, example and libs. If you have the application open, refresh your browser to be able to use the new module.
+2. Automatic: When entering Rocketbot Studio on the right margin you will find the **Addons** section, select **Install Mods**, search for the desired module and press install.  
 
 
 ## Description of the commands
@@ -22,6 +27,7 @@ Set credentials to make available the API
 |client_secret|client_secret of MercadoLibre|Your client_secret|
 |redirect_uri|redirect_uri of MercadoLibre|htpps://mercadolibre.cl/|
 |code|code of MercadoLibre|TG-9999999999999999999999|
+|Connection timeout (sec)|Maximum seconds to establish a connection with Mercado Libre. Default is 30.|30|
 
 ### Get code
   

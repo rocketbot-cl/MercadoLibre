@@ -1,14 +1,19 @@
+
+
+
+
 # MercadoLibre
   
-Módulo para trabajar con las funciones de MercadoLibre en Rocketbot  
+Modulo para interactuar con MercadoLibre desde Rocketbot.  
 
-*Read this in other languages: [English](Manual_MercadoLibre.md), [Español](Manual_MercadoLibre.es.md).*
+*Read this in other languages: [English](Manual_MercadoLibre.md), [Português](Manual_MercadoLibre.pr.md), [Español](Manual_MercadoLibre.es.md)*
   
-![banner](imgs/Banner_Mercadolibre.png)
+![banner](imgs/Banner_MercadoLibre.png)
 ## Como instalar este módulo
   
-__Descarga__ e __instala__ el contenido en la carpeta 'modules' en la ruta de Rocketbot.  
-
+Para instalar el módulo en Rocketbot Studio, se puede hacer de dos formas:
+1. Manual: __Descargar__ el archivo .zip y descomprimirlo en la carpeta modules. El nombre de la carpeta debe ser el mismo al del módulo y dentro debe tener los siguientes archivos y carpetas: \__init__.py, package.json, docs, example y libs. Si tiene abierta la aplicación, refresca el navegador para poder utilizar el nuevo modulo.
+2. Automática: Al ingresar a Rocketbot Studio sobre el margen derecho encontrara la sección de **Addons**, seleccionar **Install Mods**, buscar el modulo deseado y presionar install.  
 
 
 ## Descripción de los comandos
@@ -22,6 +27,7 @@ Establece las credenciales para tener disponible la API
 |client_secret|client_secret de MercadoLibre|Your client_secret|
 |redirect_uri|redirect_uri de MercadoLibre|htpps://mercadolibre.cl/|
 |code|code de MercadoLibre|TG-9999999999999999999999|
+|Tiempo para conectar (seg)|Segundos máximos para establecer la conexión con Mercado Libre. Por defecto 30.|30|
 
 ### Obtener codigo
   
