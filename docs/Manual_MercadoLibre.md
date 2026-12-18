@@ -27,7 +27,7 @@ Set credentials to make available the API
 |client_secret|client_secret of MercadoLibre|Your client_secret|
 |redirect_uri|redirect_uri of MercadoLibre|htpps://mercadolibre.cl/|
 |code|code of MercadoLibre|TG-9999999999999999999999|
-|Connection timeout (sec)|Maximum seconds to establish a connection with Mercado Libre. Default is 30.|30|
+|Optional timeout (seconds)|Maximum time to establish a connection with Mercado Libre, in seconds. Default 30 seconds.|30|
 
 ### Get code
   

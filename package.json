@@ -121,20 +121,19 @@
                 "pr": "30"
             },
             "title": {
-                "es": "Tiempo para conectar (seg):",
-                "en": "Connection timeout (sec):",
-                "pr": "Tempo para conectar (seg):"
+                "es": "Timeout opcional (segundos)",
+                "en": "Optional timeout (seconds)",
+                "pr": "Timeout opcional (segundos)"
             },
             "description": {
-                "es": "Segundos máximos para establecer la conexión con Mercado Libre. Por defecto 30.",
-                "en": "Maximum seconds to establish a connection with Mercado Libre. Default is 30.",
-                "pr": "Segundos máximos para estabelecer a conexão com Mercado Livre. Padrão é 30."
-
+                "es": "Tiempo máximo para establecer la conexión con Mercado Libre, en segundos. Por defecto: 30 segundos.",
+                "en": "Maximum time to establish a connection with Mercado Libre, in seconds. Default: 30 seconds.",
+                "pr": "Tempo máximo para estabelecer uma conexão com o Mercado Libre, em segundos. Padrão: 30 segundos."
             },
             "id": "timeout",
-            "css": "col-md-4",
+            "css": "col-md-6",
             "required": false
-              }
+        }
         ]
       },
       "video_youtube": "",

@@ -53,11 +53,11 @@ if module == "setCredentials":
             with open(file_credentials) as json_file:
                 data = json.load(json_file)
             refresh_token = data['refresh_token']
-            mercado_libre = MercadoLibre(client_secret, redirect_uri, client_id, code, refresh_token=refresh_token)
+            mercado_libre = MercadoLibre(client_secret, redirect_uri, client_id, code, refresh_token=refresh_token,timeout=timeout)
             grant_type = 'refresh_token'
             mercado_libre.get_access_token(file_credentials, grant_type=grant_type)
         except IOError:
-            mercado_libre = MercadoLibre(client_secret, redirect_uri, client_id, code)
+            mercado_libre = MercadoLibre(client_secret, redirect_uri, client_id, code,timeout=timeout)
             mercado_libre.get_access_token(file_credentials)
     except Exception as e:
         print("\x1B[" + "31;40mAn error occurred\x1B[" + "0m")

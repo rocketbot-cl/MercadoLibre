@@ -4,19 +4,13 @@ import json
 import requests
 from requests.structures import CaseInsensitiveDict
 import os
+import math
 from pathlib import Path
 
 
 DEFAULT_CONNECT_TIMEOUT = 30  # segundos para establecer la conexión
 DEFAULT_READ_TIMEOUT = 60     # segundos para esperar la respuesta
 
-
-def to_seconds(value, default):
-    try:
-        value = float(value)
-        return value if value > 0 else default
-    except (TypeError, ValueError):
-        return default
 
 
 def request(method, url, timeout, **kwargs):
@@ -43,8 +37,19 @@ class MercadoLibre:
         self.access_token = access_token
         self.refresh_token = refresh_token
         self.user_id = None
-        self.timeout = (DEFAULT_CONNECT_TIMEOUT, to_seconds(timeout, DEFAULT_READ_TIMEOUT))
-
+        
+        
+        if timeout not in (None, ""):
+            try:
+                timeout = float(timeout)
+            except ValueError:
+                raise Exception("El timeout debe ser un número de segundos")
+            if not math.isfinite(timeout) or timeout <= 0:
+                raise Exception("El timeout debe ser mayor que 0")
+        
+    
+        self.timeout=(timeout if timeout not in (None, "") else DEFAULT_CONNECT_TIMEOUT, DEFAULT_READ_TIMEOUT)
+        
     def get_access_token(self, file_credentials,grant_type='authorization_code'):
 
         with meli.ApiClient() as client:
