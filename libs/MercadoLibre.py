@@ -48,7 +48,7 @@ class MercadoLibre:
                 raise Exception("El timeout debe ser mayor que 0")
         
     
-        self.timeout=(timeout if timeout not in (None, "") else DEFAULT_CONNECT_TIMEOUT, DEFAULT_READ_TIMEOUT)
+        self.timeout=(DEFAULT_CONNECT_TIMEOUT, timeout if timeout not in (None, "") else DEFAULT_READ_TIMEOUT)
         
     def get_access_token(self, file_credentials,grant_type='authorization_code'):
 

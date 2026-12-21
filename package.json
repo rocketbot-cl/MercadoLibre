@@ -116,9 +116,9 @@
           {
             "type": "input",
             "placeholder": {
-                "es": "30",
-                "en": "30",
-                "pr": "30"
+                "es": "60",
+                "en": "60",
+                "pr": "60"
             },
             "title": {
                 "es": "Timeout opcional (segundos)",
@@ -126,9 +126,9 @@
                 "pr": "Timeout opcional (segundos)"
             },
             "description": {
-                "es": "Tiempo máximo para establecer la conexión con Mercado Libre, en segundos. Por defecto: 30 segundos.",
-                "en": "Maximum time to establish a connection with Mercado Libre, in seconds. Default: 30 seconds.",
-                "pr": "Tempo máximo para estabelecer uma conexão com o Mercado Libre, em segundos. Padrão: 30 segundos."
+                "es": "Tiempo máximo de espera de lectura de la respuesta de Mercado Libre, en segundos. Por defecto: 60 segundos.",
+                "en": "Maximum wait time for reading the response from Mercado Libre, in seconds. Default: 60 seconds.",
+                "pr": "Tempo máximo de espera para a leitura da resposta do Mercado Livre, em segundos. Padrão: 60 segundos."
             },
             "id": "timeout",
             "css": "col-md-6",

@@ -27,7 +27,7 @@ Establece las credenciales para tener disponible la API
 |client_secret|client_secret de MercadoLibre|Your client_secret|
 |redirect_uri|redirect_uri de MercadoLibre|htpps://mercadolibre.cl/|
 |code|code de MercadoLibre|TG-9999999999999999999999|
-|Timeout opcional (segundos)|Tiempo máximo para establecer la conexión con Mercado Libre, en segundos. Por defecto 30 segundos.|30|
+|Timeout opcional (segundos)|Tiempo máximo de espera de lectura de la respuesta de Mercado Libre, en segundos. Por defecto 60 segundos.|60|
 
 ### Obtener codigo
   
